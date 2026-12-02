@@ -1,0 +1,14 @@
+{
+  "name": "neuromesh-mod",
+  "description": "Claude Code mods from the neuromesh routing study.",
+  "owner": {
+    "name": "farhanakhtar0x66"
+  },
+  "plugins": [
+    {
+      "name": "neuromesh-mod",
+      "source": "./",
+      "description": "Bash output compressor, call-8 progress gate and live status for Claude Code."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "neuromesh-mod",
+  "version": "0.1.0",
+  "description": "Compresses noisy passing Bash output, gates unproductive turns at call 8, and shows live progress in the status line.",
+  "author": { "name": "farhanakhtar0x66", "url": "https://github.com/farhanakhtar0x66" },
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png"
+}
