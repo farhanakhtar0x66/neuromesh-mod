@@ -2,6 +2,8 @@
 
 **94 lines of zero-dependency TypeScript that make Claude Code cheaper to run.** Distilled from the [neuromesh](https://github.com/farhanakhtar0x66/neuromesh) SWE-bench-Live routing study.
 
+![neuromesh-mod on Haiku: seq 1 300 cut to 81 lines, the call-8 toast, and /escalate](assets/demo.gif)
+
 ## Why call 8
 
 Offline cap sweep on SWE-bench-Live: escalate from a cheaper model to Opus if it hasn't edited a file by tool call *N*.
